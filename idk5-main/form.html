@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="main.css">
+    <title>11a1 HTML project 2026 - HTML Űrlap</title>
+</head>
+<body>
+    <header>
+        <div id="logo">
+            <a href="index.html"><img src="letöltés (1).png" alt="premo logo" width="190" title="premo-logo"></a>
+        </div>
+        <div id="banner-content">
+            <a href="index.html"><h1 title="11a HTML project 2026">11a HTML project 2026</h1></a>
+            <h2>&#171;header&#187;</h2>
+        </div>
+    </header>
+    <div class="container">
+        <nav>
+            <h2>&#171;nav&#187;</h2>
+            <div id="menu">
+                <ul>
+                    <li><a href="index.html">Főoldal</a></li>
+                    <li><a href="#nogo">HTML/CSS Demo</a>
+                        <ul>
+                     <a href="animation.html">CSS Animáció</a></li>
+                            <li><a href="form.html">HTML Űrlap</a></li>
+                            <li><a href="table.html">HTML Táblázat</a></li>
+                            <li><a href="gallery.html">Képgaléria</a></li>
+                            <li><a href="media.html">Média</a></li>
+                            <li><a href="form.html">Űrlap</a></li>
+                </ul>
+                </li>
+            </div>
+        </nav>
+        <section>
+            <h2>&#171;section&#187;</h2>
+            <article>
+                <h2>&#171;HTML Űrlap&#187;</h2>
+                <form action="">
+                    <fieldset>
+                        <legend>Megrendelő adatai</legend>
+                        <p>
+                            <label for="nev">Név: <input type="text" name="nev" id="nev" placeholder="Név..." required></label>
+                            <small>Vezetéknév Keresztnév</small>
+                        </p>
+                        <p>
+                            <label for="telefon">Telefon: <input type="tel" name="telefon" id="telefon" size="17" placeholder="Telefon szám..." required></label>
+                        </p>
+                        <p>
+                            <label for="cim">Kiszálítási cím: <input type="text" name="cim" id="cim" placeholder="Ide kérem..." required></label>
+                        </p>
+                        <p>
+                            <label for="email">Email cím: <input type="text" name="cim" id="cim" placeholder="Ide kérem..." required></label>
+                        </p>
+                    </fieldset>
+                    <fieldset>
+                        <legend>A pizza mérete</legend>
+                        <p>
+                             <label for=""><input type="radio" name="meret" value="kicsi" checked>kicsi</label>
+                        </p>
+                        <p>
+                             <label for=""><input type="radio" name="meret" value="nagy">nagy</label>
+                        </p>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Feltétek</legend>
+                            <p><label for=""><input type="checkbox" name="feltet1" value="sonka">sonka</label></p>
+                            <p><label for=""><input type="checkbox" name="feltet2" value="sajt">sajt</label></p>
+                            <p><label for=""><input type="checkbox" name="feltet3" value="gomba">gomba</label></p>
+                    </fieldset>
+                    <p><label for="">Mennyiség: <input type="number" name="mennyiseg"></label></p>
+                    <p><label for="">Kért kiszálítási idő: <input type="date" name="kiszalitas"></label></p>
+                    <p><label for="">Egyéb kívánságok:<br> <textarea name="egyeb" id="egyeb"></textarea></label></p>
+                    <button type="reset">Alaphelyzet</button>
+                    <button type="submit">Elküldés</button>
+                </form>
+            </article>
+        </section>
+    </div>
+    <footer>
+        <h2>&#171;footer&#187;</h2>
+        <p>&#169;T2025/26 | Tatár Imre | All Rights Reserved&#169;</p>
+    </footer>
+</body>
+</html>
